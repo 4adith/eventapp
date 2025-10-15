@@ -1,0 +1,28 @@
+# Virtual environment
+env/
+venv/
+ENV/
+
+# Database
+*.sqlite3
+db.sqlite3
+
+# Python
+*.pyc
+__pycache__/
+*.so
+.Python
+
+# Django
+staticfiles/
+media/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
